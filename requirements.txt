@@ -1,0 +1,10 @@
+streamlit
+openai-whisper
+sentence-transformers
+transformers
+yt-dlp
+reportlab
+python-docx
+torch --index-url https://download.pytorch.org/whl/cpu
+torchaudio --index-url https://download.pytorch.org/whl/cpu
+numpy
